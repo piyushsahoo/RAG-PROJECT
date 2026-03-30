@@ -1,0 +1,35 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+
+# Env variables
+.env
+
+# Chroma DB
+chroma-db/
+
+# OS files
+.DS_Store
+Thumbs.db
+.venv/
+.env
+chroma-db/
+__pycache__/
+*.pyc
+uv.lock
+.python-version
