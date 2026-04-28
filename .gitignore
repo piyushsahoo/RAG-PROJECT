@@ -33,3 +33,15 @@ __pycache__/
 *.pyc
 uv.lock
 .python-version
+# Environment
+.env
+
+# Virtual env
+.venv/
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
